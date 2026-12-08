@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Mokka Crumb luxury cafe and patisserie in Brooklyn.">
+    <title>Contact | Mokka Crumb</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html" aria-label="Mokka Crumb home">
+                <span class="logo-mark">MC</span>
+                <span>Mokka <em>Crumb</em></span>
+            </a>
+            <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="products.html">Menu</a>
+                <a href="index.html#story">Our Story</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="login.html">Sign In</a>
+            </nav>
+            <div class="header-actions">
+                <button class="search-toggle" type="button" aria-label="Search menu" aria-expanded="false" data-search-toggle>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
+                </button>
+                <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">Dark mode</button>
+                <a class="btn btn-outline btn-small" href="products.html">Explore Menu</a>
+                <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <p class="eyebrow eyebrow-light"><span></span> Concierge &amp; Inquiries</p>
+            <h1>Let us welcome<br><em>you soon.</em></h1>
+            <p>For private pastry orders, event catering, press inquiries, or a warm note to our baristas, we are delighted to assist you.</p>
+        </section>
+
+        <section class="contact-content">
+            <div class="contact-details">
+                <p class="eyebrow"><span></span> Our Salon</p>
+                <h2>Find us here.</h2>
+
+                <div class="detail-item">
+                    <span class="detail-icon">&#9906;</span>
+                    <div>
+                        <strong>Visit Us</strong>
+                        <p>raiya road<br>
+                        rajkot,360005</p>
+                        <a href="https://maps.google.com" target="_blank" rel="noreferrer">Open in Maps &#8599;</a>
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <span class="detail-icon">&#9719;</span>
+                    <div>
+                        <strong>Opening Hours</strong>
+                        <p>Monday – Friday: 7:00am – 5:00pm<br>Saturday – Sunday: 8:00am – 5:00pm</p>
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <span class="detail-icon">&#9993;</span>
+                    <div>
+                        <strong>Direct Concierge</strong>
+                        <p>hello@mokkacrumb.com<br>(718) 555-0148</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-panel">
+                <p class="form-kicker">Guest Correspondence</p>
+                <h2>Send a message</h2>
+                <p class="form-subtitle">Our hospitality team responds within one business day.</p>
+                <form id="contact-form">
+                    <div class="form-row">
+                        <div>
+                            <label for="contact-name">Your Name</label>
+                            <input id="contact-name" type="text" placeholder="Rameshbhai" required>
+                        </div>
+                        <div>
+                            <label for="contact-email">Email Address</label>
+                            <input id="contact-email" type="email" placeholder="you@example.com" required>
+                        </div>
+                    </div>
+                    <label for="contact-topic">Inquiry Topic</label>
+                    <select id="contact-topic">
+                        <option>General Inquiry</option>
+                        <option>Private Catering &amp; Events</option>
+                        <option>Table Reservation</option>
+                        <option>Press &amp; Collaborations</option>
+                    </select>
+                    <label for="contact-message">Your Message</label>
+                    <textarea id="contact-message" rows="5" placeholder="Share how we can make your visit memorable..." required></textarea>
+                    <button class="btn btn-dark form-button" type="submit">Send Message <span>&#8594;</span></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="logo" href="index.html">
+                <span class="logo-mark">MC</span>
+                <span>Mokka <em>Crumb</em></span>
+            </a>
+            <p class="footer-tagline">Slow mornings, crafted with grace.</p>
+            <div class="socials">
+                <a href="index.html">Home</a>
+                <a href="products.html">Menu</a>
+                <a href="login.html">Sign In</a>
+                <a href="mailto:hello@mokkacrumb.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

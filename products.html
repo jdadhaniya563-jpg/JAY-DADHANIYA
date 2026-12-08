@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the Mokka Crumb luxury coffee, breakfast, bakery, and lunch menu.">
+    <title>Menu | Mokka Crumb</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html" aria-label="Mokka Crumb home">
+                <span class="logo-mark">MC</span>
+                <span>Mokka <em>Crumb</em></span>
+            </a>
+            <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="products.html" class="active">Menu</a>
+                <a href="index.html#story">Our Story</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Sign In</a>
+            </nav>
+            <div class="header-actions">
+                <button class="search-toggle" type="button" aria-label="Search menu" aria-expanded="false" data-search-toggle>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
+                </button>
+                <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">Dark mode</button>
+                <a class="btn btn-outline btn-small" href="contact.html">Visit Us</a>
+                <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="products-hero-grid">
+                <div class="products-hero-copy">
+                    <p class="eyebrow eyebrow-light"><span></span> All-Day Atelier Menu</p>
+                    <h1>Curated flavors<br><em>for every hour.</em></h1>
+                    <p>Small-batch roasted espresso, seasonal morning plates, and delicate patisserie baked fresh at dawn inside Mokka Crumb.</p>
+                </div>
+                <div class="products-hero-art">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85" alt="Fresh pastries displayed on the counter">
+                    <span>Fresh<br><strong>Daily</strong></span>
+                </div>
+            </div>
+        </section>
+
+        <nav class="category-nav" aria-label="Menu categories">
+            <div class="category-nav-inner">
+                <button class="filter-btn is-active" type="button" data-category="all">All Selections</button>
+                <button class="filter-btn" type="button" data-category="coffee">Coffee &amp; Drinks</button>
+                <button class="filter-btn" type="button" data-category="breakfast">Breakfast</button>
+                <button class="filter-btn" type="button" data-category="bakery">From the Bakery</button>
+                <button class="filter-btn" type="button" data-category="lunch">Lunch</button>
+            </div>
+        </nav>
+
+        <section class="products-section" id="coffee" data-section="coffee">
+            <div class="products-heading">
+                <div>
+                    <p class="eyebrow"><span></span> House Roastery</p>
+                    <h2>Coffee &amp; Drinks</h2>
+                </div>
+                <p>Roasted with precision. Poured with velvet grace.</p>
+            </div>
+            <div class="product-grid">
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="Honey cinnamon latte">
+                        <span class="tag">House Favorite</span>
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Honey Cinnamon Latte</h3>
+                            <p>Double espresso, silky oat milk, wildflower honey, and Ceylon cinnamon.</p>
+                        </div>
+                        <strong>₹5.50</strong>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=85" alt="Daily drip coffee">
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Estate Pour Over</h3>
+                            <p>Our single-origin seasonal roast, hand-brewed fresh for clean tasting notes.</p>
+                        </div>
+                        <strong>₹3.50</strong>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85" alt="Cloud matcha">
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Cloud Matcha</h3>
+                            <p>First-harvest ceremonial Uji matcha layered beneath vanilla sweet cream foam.</p>
+                        </div>
+                        <strong>₹5.75</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="products-section" id="breakfast" data-section="breakfast">
+            <div class="products-heading">
+                <div>
+                    <p class="eyebrow"><span></span> Morning Table</p>
+                    <h2>Breakfast</h2>
+                </div>
+                <p>Bright, nourishing, and prepared to order.</p>
+            </div>
+            <div class="product-grid">
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=900&q=85" alt="Green goddess toast">
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Green Goddess Toast</h3>
+                            <p>Smashed avocado, fresh herbs, spiced chili crisp, and soft poached egg.</p>
+                        </div>
+                        <strong>₹11.00</strong>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85" alt="Berry crunch bowl">
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Berry Velvet Parfait</h3>
+                            <p>Strained Greek yogurt, macerated berries, and toasted almond honey granola.</p>
+                        </div>
+                        <strong>₹9.50</strong>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=85" alt="Soft scramble">
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Truffle Soft Scramble</h3>
+                            <p>Pasture-raised eggs folded with chive creme fraiche on toasted sourdough.</p>
+                        </div>
+                        <strong>₹12.00</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="products-section" id="bakery" data-section="bakery">
+            <div class="products-heading">
+                <div>
+                    <p class="eyebrow"><span></span> Stone Hearth</p>
+                    <h2>From the Bakery</h2>
+                </div>
+                <p>Delicate, flaky, and golden from our morning oven.</p>
+            </div>
+            <div class="product-grid">
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" alt="Almond croissant">
+                        <span class="tag">Chef Choice</span>
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Almond Croissant</h3>
+                            <p>Twice-baked French croissant filled with rich almond cream and toasted flakes.</p>
+                        </div>
+                        <strong>₹4.50</strong>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85" alt="Morning bun">
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Caramelized Morning Bun</h3>
+                            <p>Brioche laminated with blood orange zest, cinnamon sugar, and crisp edges.</p>
+                        </div>
+                        <strong>₹4.25</strong>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=900&q=85" alt="Sea salt cookie">
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Brown Butter Chocolate Cookie</h3>
+                            <p>70% single-origin dark chocolate folded into browned butter and sea salt.</p>
+                        </div>
+                        <strong>₹3.75</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="products-section" id="lunch" data-section="lunch">
+            <div class="products-heading">
+                <div>
+                    <p class="eyebrow"><span></span> Midday Fare</p>
+                    <h2>Lunch</h2>
+                </div>
+                <p>Seasonal ingredients balanced with refined simplicity.</p>
+            </div>
+            <div class="product-grid">
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=85" alt="Market melt">
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Artisan Three-Cheese Melt</h3>
+                            <p>Aged gruyere, sharp cheddar, and fontina with house roasted tomato jam.</p>
+                        </div>
+                        <strong>₹12.50</strong>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85" alt="Market salad">
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Garden Herb Salad</h3>
+                            <p>Tender market greens, ancient grains, fresh herbs, and Meyer lemon vinaigrette.</p>
+                        </div>
+                        <strong>₹11.50</strong>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Golden grain bowl">
+                    </div>
+                    <div class="menu-info">
+                        <div>
+                            <h3>Golden Harvest Bowl</h3>
+                            <p>Charred heirloom vegetables, warm farro, whipped tahini, and toasted seeds.</p>
+                        </div>
+                        <strong>₹13.00</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="order-banner">
+            <div class="order-banner-inner">
+                <div>
+                    <p class="eyebrow eyebrow-light"><span></span> Private Pickup &amp; Catering</p>
+                    <h2>Good things<br><em>worth sharing.</em></h2>
+                </div>
+                <div class="order-banner-copy">
+                    <p>Planning a morning gathering or need your espresso and pastry box ready upon arrival? Reach out to our concierge team.</p>
+                    <a class="btn btn-gold" href="contact.html">Arrange Pickup <span>&#8599;</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="logo" href="index.html">
+                <span class="logo-mark">MC</span>
+                <span>Mokka <em>Crumb</em></span>
+            </a>
+            <p class="footer-tagline">Slow mornings, crafted with grace.</p>
+            <div class="socials">
+                <a href="index.html">Home</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Sign In</a>
+                <a href="mailto:hello@mokkacrumb.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

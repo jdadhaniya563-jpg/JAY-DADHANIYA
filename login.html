@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign in to your Mokka Crumb member account.">
+    <title>Sign In | Mokka Crumb</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="account-page">
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html" aria-label="Mokka Crumb home">
+                <span class="logo-mark">MC</span>
+                <span>Mokka <em>Crumb</em></span>
+            </a>
+            <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="products.html">Menu</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="active">Sign In</a>
+            </nav>
+            <div class="header-actions">
+                <button class="search-toggle" type="button" aria-label="Search menu" aria-expanded="false" data-search-toggle>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
+                </button>
+                <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">Dark mode</button>
+                <a class="btn btn-outline btn-small" href="register.html">Join Now</a>
+                <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="account-layout">
+        <div class="account-intro">
+            <p class="eyebrow"><span></span> Members Salon</p>
+            <h1>Welcome back<br><em>to the table.</em></h1>
+            <p>Sign in to access your Mokka Crumb member privileges, save signature pairings, and receive seasonal tasting invitations.</p>
+            <div class="account-image">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="Espresso and freshly baked pastry">
+            </div>
+        </div>
+
+        <div class="form-panel">
+            <p class="form-kicker">Member Access</p>
+            <h2>Sign in</h2>
+            <p class="form-subtitle">Good to see you again.</p>
+            <form id="login-form" novalidate>
+                <label for="login-email">Email Address</label>
+                <input id="login-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" aria-describedby="login-email-error" required>
+                <p class="field-error" id="login-email-error"></p>
+
+                <div class="label-row">
+                    <label for="login-password">Password</label>
+                    <a href="#" id="forgot-link">Forgot password?</a>
+                </div>
+                <div class="password-wrap">
+                    <input id="login-password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" aria-describedby="login-password-error" required>
+                    <button class="toggle-password" type="button" data-target="login-password">Show</button>
+                </div>
+                <p class="field-error" id="login-password-error"></p>
+
+                <label class="check-row">
+                    <input type="checkbox">
+                    <span>Keep me signed in</span>
+                </label>
+
+                <button class="btn btn-dark form-button" type="submit">Sign In <span>&#8594;</span></button>
+            </form>
+            <p class="form-footer">New to Mokka Crumb? <a href="register.html">Create an account</a></p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="logo" href="index.html">
+                <span class="logo-mark">MC</span>
+                <span>Mokka <em>Crumb</em></span>
+            </a>
+            <p class="footer-tagline">Slow mornings, crafted with grace.</p>
+            <div class="socials">
+                <a href="index.html">Home</a>
+                <a href="products.html">Menu</a>
+                <a href="contact.html">Contact</a>
+                <a href="mailto:hello@mokkacrumb.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
